@@ -1,0 +1,18 @@
+<odoo>
+<!-- Client action record for Dashboard -->
+    <record id="hr_action_dashboard" model="ir.actions.client">
+        <field name="name">Dashboard</field>
+        <field name="tag">hr_dashboard</field>
+    </record>
+    <record id="action_all_dashboard_tiles" model="ir.actions.client">
+        <field name="name">AllDashboardTiles</field>
+        <field name="tag">all_dashboard_tiles</field>
+    </record>
+<!--  Menu record for dashboard  -->
+    <menuitem id="hrms_dashboard_menu_root"
+              name="Dashboard"
+              action="action_all_dashboard_tiles"
+              web_icon="hrms_dashboard,static/description/icon.png"
+              sequence="-101"
+              groups="base.group_user"/>
+</odoo>

@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates id="template" xml:space="preserve">
+    <!-- This is a comment describing the CRM Dashboard section -->
+    <t t-name="AllDashboardTile">
+        <div class="row">
+            <div class="col-12 ml-2 mt-2 text-left m-3">
+                <h1 style="font-weight: 900 !important;">Dashboard</h1>
+            </div>
+        </div>
+        <div class="oh_dashboards"
+             style="margin-top: 20px; overflow-y: scroll;vertical-align: middle;overflow-x: clip;max-height: -webkit-fill-available;">
+            <div class="container-fluid my-5 o_hr_dashboard">
+                <t t-call="GetTiles"/>
+            </div>
+        </div>
+<!--        <div class="col-lg-6">-->
+<!--            <div class="shop-parent-container">-->
+<!--                <div class="shop-location" id="shop_loc">-->
+<!--                    <h3>CASA DE HILO</h3>-->
+<!--                    <img src="/hrms_dashboard/static/src/img/casa1.png"-->
+<!--                                     id="loc_img" alt=""/>-->
+<!--                    <div>-->
+<!--                        <button id="btn-elsa" data-location="Elsa" t-on-click="_onClickBtn" title="Elsa">-->
+<!--                            <div id="inner-circle" />-->
+<!--                        </button>-->
+<!--                        <button id="btn-university" data-location="University Drive" t-on-click="_onClickBtn" title="University Drive">-->
+<!--                            <div id="inner-circle" />-->
+<!--                        </button>-->
+<!--                        <button id="btn-trenton" data-location="Trenton" t-on-click="_onClickBtn" title="Trenton">-->
+<!--                            <div id="inner-circle" />-->
+<!--                        </button>-->
+<!--                        <button id="btn-n-mcallen" data-location="Tenth Street" t-on-click="_onClickBtn" title="Tenth Street">-->
+<!--                            <div id="inner-circle" />-->
+<!--                        </button>-->
+<!--                        <button id="btn-mcallen" data-location="Nolana" t-on-click="_onClickBtn" title="Nolana">-->
+<!--                            <div id="inner-circle" />-->
+<!--                        </button>-->
+<!--                        <button id="btn-sanjuan" data-location="San Juan" t-on-click="_onClickBtn" title="San Juan">-->
+<!--                            <div id="inner-circle" />-->
+<!--                        </button>-->
+<!--                        <button id="btn-alamo" data-location="Alamo" t-on-click="_onClickBtn" title="Alamo">-->
+<!--                            <div id="inner-circle" />-->
+<!--                        </button>-->
+<!--                        <button id="btn-pharr" data-location="Pharr" t-on-click="_onClickBtn" title="Pharr">-->
+<!--                            <div id="inner-circle" />-->
+<!--                        </button>-->
+<!--                        <button id="btn-laplaza" data-location="Mall Kiosk" t-on-click="_onClickBtn" title="Mall Kiosk">-->
+<!--                            <div id="inner-circle" />-->
+<!--                        </button>-->
+<!--                        <button id="btn-palmhurst" data-location="Palmhurst" t-on-click="_onClickBtn" title="Palmhurst">-->
+<!--                            <div id="inner-circle" />-->
+<!--                        </button>-->
+<!--                        <button id="btn-penitas" data-location="Penitas" t-on-click="_onClickBtn" title="Penitas">-->
+<!--                            <div id="inner-circle" />-->
+<!--                        </button>-->
+<!--                        <button id="btn-boca-chica" data-location="Boca Chica" t-on-click="_onClickBtn" title="Boca Chica">-->
+<!--                            <div id="inner-circle" />-->
+<!--                        </button>-->
+<!--                        <button id="btn-ruben" data-location="Ruben Torres" t-on-click="_onClickBtn" title="Ruben Torres">-->
+<!--                            <div id="inner-circle" />-->
+<!--                        </button>-->
+<!--                        <button id="btn-mall-salon" data-location="Mall Salon" t-on-click="_onClickBtn" title="Mall Salon">-->
+<!--                            <div id="inner-circle" />-->
+<!--                        </button>-->
+<!--                        <button id="btn-rgcity" data-location="Rio Grande City" t-on-click="_onClickBtn" title="Rio Grande City">-->
+<!--                            <div id="inner-circle" />-->
+<!--                        </button>-->
+<!--                    </div>-->
+<!--                </div>-->
+<!--            </div>-->
+<!--        </div>-->
+        <br/>
+        <br/>
+    </t>
+    <t t-name="GetTiles">
+            <section class="dashboard_main_section"
+                     id="main_section_manager">
+                <div class="container-fluid">
+                    <div class="crm_dash_cards row">
+                        <div class="col-sm-12 col-md-3">
+                            <div class="tile-card dashboard-card card-shadow my_lead"
+                                 t-on-click="get_pos_dashboard">
+                                <div class="bg-mauve-light d-flex justify-content-center align-items-center">
+                                    <i class='fa fa-archive text-mauve large-icon'/>
+                                </div>
+                                <div>
+                                    <h3 class="tile-title">Point Of Sale</h3>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-12 col-md-3">
+                            <div class="tile-card dashboard-card card-shadow unassigned_leads"
+                                 t-on-click="get_sales_dashboard">
+                                <div class="bg-mauve-light d-flex justify-content-center align-items-center">
+                                    <i class="fa fa-pie-chart text-mauve large-icon"/>
+                                </div>
+                                <div>
+                                    <h3 class="tile-title">Sales</h3>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-12 col-md-3">
+                            <div class="tile-card dashboard-card card-shadow opportunity"
+                                 t-on-click="get_hrms_dashboard">
+                                <div class="bg-mauve-light d-flex justify-content-center align-items-center">
+                                    <i class="fa fa-address-card text-mauve large-icon"/>
+                                </div>
+                                <div>
+                                    <h3 class="tile-title">HRMS</h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-12 col-md-3">
+                            <div class="tile-card dashboard-card card-shadow exp_revenue"
+                                 t-on-click="get_crm_dashboard">
+                                <div class="bg-mauve-light d-flex justify-content-center align-items-center">
+                                    <i class="fa fa-trophy text-mauve large-icon"/>
+                                </div>
+                                <div>
+                                    <h3 class="tile-title">CRM</h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-12 col-md-3">
+                            <div class="tile-card dashboard-card card-shadow revenue_card"
+                                 t-on-click="get_inventory_dashboard">
+                                <div class="bg-mauve-light d-flex justify-content-center align-items-center">
+                                    <i class="fa fa-stack-overflow text-mauve large-icon"/>
+                                </div>
+                                <div>
+                                    <h3 class="tile-title">Inventory</h3>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-12 col-md-3">
+                            <div class="tile-card dashboard-card card-shadow unassigned_leads"
+                                 t-on-click="get_purchase_dashboard">
+                                <div class="bg-mauve-light d-flex justify-content-center align-items-center">
+                                    <i class='fa fa-shopping-bag text-mauve large-icon'/>
+
+                                </div>
+                                <div>
+                                    <h3 class="tile-title">Purchase</h3>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-sm-12 col-md-3">
+                            <div class="tile-card dashboard-card card-shadow unassigned_leads"
+                                 t-on-click="get_accounting_dashboard">
+                                <div class="bg-mauve-light d-flex justify-content-center align-items-center">
+                                    <i class='fa fa-money text-mauve large-icon'/>
+                                </div>
+                                <div>
+                                    <h3 class="tile-title">Accounting</h3>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+    </t>
+</templates>

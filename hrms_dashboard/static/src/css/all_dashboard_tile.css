@@ -1,0 +1,276 @@
+/*.dashboard-card__icon-container {
+    height: 80px;
+    width: 80px;
+}*/
+.tile-card {
+   /* background-color: #7D7EAF !important;*/
+    background:linear-gradient(90deg, #004385 0%, #1976d2 100%);
+    height:60px !important;
+    width:auto;
+}
+
+.tile-title {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 25px;
+}
+.large-icon {
+    font-size: 64px;
+    background:linear-gradient(90deg, #004385 0%, #1976d2 100%);
+    color: #ffffff;
+}
+
+.text-align {
+  margin-left: 17px;
+}
+
+.shop-parent-container {
+    width: 1350px; /* Fixed width */
+    height: 800px; /* Fixed height */
+    margin: 0 auto; /* Center horizontally */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#shop_loc {
+    width: 1258.58px; /* Fixed width */
+    height: 600px; /* Fixed height */
+    position: relative; /* Enable relative positioning for child elements */
+    border: 2px solid #ccc; /* Optional: for visibility */
+    overflow: hidden;
+}
+
+#loc_img {
+    width: 100%; /* Match parent width */
+    height: 100%; /* Match parent height */
+    object-fit: cover;
+}
+
+#inner-circle {
+    width: 50%;
+    height: 50%;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 25%;
+    left: 25%;
+}
+
+#shop_loc #btn-elsa {
+    position: absolute;
+    top: 13%;
+    left: 43.8%;
+    transform: translate(-50%, -50%) rotate(-45deg);
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    border: none;
+    border-radius: 50% 50% 50% 0;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+#shop_loc #btn-university {
+    position: absolute;
+    top: 10.5%; /* Adjust to position vertically relative to the image */
+    left: 24%; /* Adjust to position horizontally relative to the image */
+    transform: translate(-50%, -50%) rotate(-45deg);
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    border: none;
+    border-radius: 50% 50% 50% 0; /* Creates location pin shape */
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+#btn-trenton {
+    position: absolute;
+    top: 21%; /* Adjust to position vertically relative to the image */
+    left: 25.3%; /* Adjust to position horizontally relative to the image */
+    transform: translate(-50%, -50%) rotate(-45deg);
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    border: none;
+    border-radius: 50% 50% 50% 0; /* Creates location pin shape */
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+#btn-n-mcallen {
+    position: absolute;
+    top: 25.8%; /* Adjust to position vertically relative to the image */
+    left: 24.6%; /* Adjust to position horizontally relative to the image */
+    transform: translate(-50%, -50%) rotate(-45deg);
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    border: none;
+    border-radius: 50% 50% 50% 0; /* Creates location pin shape */
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+#btn-mcallen {
+    position: absolute;
+    top: 27%; /* Adjust to position vertically relative to the image */
+    left: 22.8%; /* Adjust to position horizontally relative to the image */
+    transform: translate(-50%, -50%) rotate(-45deg);
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    border: none;
+    border-radius: 50% 50% 50% 0; /* Creates location pin shape */
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+#btn-sanjuan {
+    position: absolute;
+    top: 36%; /* Adjust to position vertically relative to the image */
+    left: 30.7%; /* Adjust to position horizontally relative to the image */
+    transform: translate(-50%, -50%) rotate(-45deg);
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    border: none;
+    border-radius: 50% 50% 50% 0; /* Creates location pin shape */
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+#btn-alamo {
+    position: absolute;
+    top: 39.4%; /* Adjust to position vertically relative to the image */
+    left: 32.4%; /* Adjust to position horizontally relative to the image */
+    transform: translate(-50%, -50%) rotate(-45deg);
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    border: none;
+    border-radius: 50% 50% 50% 0; /* Creates location pin shape */
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+#btn-pharr {
+    position: absolute;
+    top: 42.2%; /* Adjust to position vertically relative to the image */
+    left: 27.8%; /* Adjust to position horizontally relative to the image */
+    transform: translate(-50%, -50%) rotate(-45deg);
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    border: none;
+    border-radius: 50% 50% 50% 0; /* Creates location pin shape */
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+#btn-laplaza {
+    position: absolute;
+    top: 40%; /* Adjust to position vertically relative to the image */
+    left: 23.6%; /* Adjust to position horizontally relative to the image */
+    transform: translate(-50%, -50%) rotate(-45deg);
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    border: none;
+    border-radius: 50% 50% 50% 0; /* Creates location pin shape */
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+#btn-palmhurst {
+    position: absolute;
+    top: 24%; /* Adjust to position vertically relative to the image */
+    left: 16.5%; /* Adjust to position horizontally relative to the image */
+    transform: translate(-50%, -50%) rotate(-45deg);
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    border: none;
+    border-radius: 50% 50% 50% 0; /* Creates location pin shape */
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+#btn-penitas {
+    position: absolute;
+    top: 26%;
+    left: 5.8%;
+    transform: translate(-50%, -50%) rotate(-45deg);
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    border: none;
+    border-radius: 50% 50% 50% 0;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+#btn-boca-chica {
+    position: absolute;
+    top: 100.5%;
+    left: 88.2%;
+    transform: translate(-50%, -50%) rotate(-45deg);
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    border: none;
+    border-radius: 50% 50% 50% 0;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+#btn-ruben {
+    position: absolute;
+    top: 94%;
+    left: 87.8%;
+    transform: translate(-50%, -50%) rotate(-45deg);
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    border: none;
+    border-radius: 50% 50% 50% 0;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+#btn-mall-salon {
+    position: absolute;
+    top: 28%;
+    left: 26%;
+    transform: translate(-50%, -50%) rotate(-45deg);
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    border: none;
+    border-radius: 50% 50% 50% 0;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+#btn-rgcity {
+    position: absolute;
+    top: 65%;
+    left: 24%;
+    transform: translate(-50%, -50%) rotate(-45deg);
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    border: none;
+    border-radius: 50% 50% 50% 0;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+
+.location-name {
+    position: absolute;
+    top: 50%; /* Aligns vertically to the button */
+    left: 60px; /* Adjusts position relative to the button */
+    transform: translateY(-50%);
+    font-size: 14px;
+    color: #555;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 5px 10px;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    white-space: nowrap;
+}

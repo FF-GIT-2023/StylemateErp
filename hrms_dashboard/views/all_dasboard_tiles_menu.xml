@@ -1,0 +1,6 @@
+<odoo>
+    <record id="action_all_dashboard_tiles" model="ir.actions.client">
+        <field name="name">AllDashboardTiles</field>
+        <field name="tag">all_dashboard_tiles</field>
+    </record>
+</odoo>
